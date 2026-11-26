@@ -1,0 +1,18 @@
+# CIFAR-10 datasets
+data/
+cifar10_data/
+*.tar.gz
+
+# Model checkpoints
+*.pth
+*.pt
+*.joblib
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/

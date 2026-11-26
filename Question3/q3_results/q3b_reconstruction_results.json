@@ -1,0 +1,7 @@
+{
+    "corrupted_input_test_mse": 0.00974580880800883,
+    "clean_autoencoder_on_corrupted_test_mse": 0.00974580880800883,
+    "denoising_autoencoder_test_mse": 0.005770962314804395,
+    "clean_autoencoder_clean_test_mse": 0.0020572672121226786,
+    "denoising_validation_mse": 0.005785484416286151
+}

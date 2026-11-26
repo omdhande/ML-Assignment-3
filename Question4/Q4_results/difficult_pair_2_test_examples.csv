@@ -1,0 +1,6 @@
+Actual,Predicted,Decision Score,Correct
+automobile,automobile,-0.0008295230824175714,True
+truck,automobile,-0.0008739146370880246,False
+truck,truck,0.0012015113306156344,True
+automobile,automobile,-0.0012703698174419964,True
+automobile,truck,0.001375915709382447,False

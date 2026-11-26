@@ -1,0 +1,6 @@
+{
+    "clean_ae_frozen_encoder_linear_probe_test_accuracy": 0.3166,
+    "denoising_ae_frozen_encoder_linear_probe_test_accuracy": 0.3758,
+    "clean_ae_reconstruction_test_mse": 0.00974580880800883,
+    "denoising_ae_reconstruction_test_mse": 0.005770962314804395
+}

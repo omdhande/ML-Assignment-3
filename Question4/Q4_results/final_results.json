@@ -1,0 +1,16 @@
+{
+    "seed": 26014,
+    "best_kernel": "rbf",
+    "best_C": 100.0,
+    "best_validation_accuracy": 0.448,
+    "test_accuracy": 0.441,
+    "support_vector_fraction": 0.9776,
+    "ARI": 0.039206712412401666,
+    "NMI": 0.07820767009521931,
+    "training_subset_size": 5000,
+    "validation_size": 5000,
+    "test_size": 10000,
+    "representation": "Raw flattened RGB pixels",
+    "svm_cache_size_mb": 256,
+    "clustering_algorithm": "MiniBatchKMeans"
+}

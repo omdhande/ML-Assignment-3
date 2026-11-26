@@ -1,0 +1,17 @@
+[
+    {
+        "bottleneck": 64,
+        "parameters": 595331,
+        "validation_mse": 0.007586980955799421
+    },
+    {
+        "bottleneck": 256,
+        "parameters": 1381955,
+        "validation_mse": 0.0028165007238586744
+    },
+    {
+        "bottleneck": 1024,
+        "parameters": 4528451,
+        "validation_mse": 0.00206234533538421
+    }
+]

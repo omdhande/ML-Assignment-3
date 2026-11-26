@@ -1,0 +1,6 @@
+Actual,Predicted,Decision Score,Correct
+deer,deer,0.00012720709504611405,True
+bird,bird,-0.00015291948871519467,True
+deer,deer,0.00041511320500521587,True
+bird,bird,-0.0015054121490333111,True
+deer,bird,-0.0016997041111975614,False

@@ -1,0 +1,3 @@
+Model,Parameters,Best Epoch,Best Validation Accuracy,Final Training Accuracy
+Standard MLP,3676682,15,53.38,91.82222222222222
+Augmented MLP,3676682,28,45.98,43.815555555555555

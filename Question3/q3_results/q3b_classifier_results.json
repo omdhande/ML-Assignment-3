@@ -1,0 +1,6 @@
+{
+    "clean_test_accuracy": 0.7724,
+    "corrupted_test_accuracy": 0.1151,
+    "clean_ae_reconstruction_accuracy": 0.3219,
+    "denoising_ae_reconstruction_accuracy": 0.3194
+}

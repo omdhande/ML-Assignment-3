@@ -1,0 +1,3 @@
+Method,Metric,Result
+SVM Classification,Test Accuracy,0.441
+K-Means Clustering,ARI / NMI,0.0392 / 0.0782

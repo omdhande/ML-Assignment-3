@@ -1,0 +1,6 @@
+Actual,Predicted,Decision Score,Correct
+dog,dog,0.0016336245125756488,True
+dog,cat,-0.0017490696404604822,False
+cat,dog,0.0019299703739107943,False
+dog,cat,-0.0021197115062698557,False
+cat,dog,0.0023139958990922305,False
